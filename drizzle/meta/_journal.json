@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1784920239672,
+      "tag": "0000_brown_puff_adder",
+      "breakpoints": true
+    }
+  ]
+}
